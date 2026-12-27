@@ -1,7 +1,7 @@
 # Welcome to magicmycloset! 
-This project combines algorithms, web design, and fashion. Using my actual clothing and outfits, I built a sparse tensor of top, bottom, and accessories/layering combinations to recommend new outfits. 
+This project combines algorithms, math, and fashion. Using my actual clothing and outfits, I built a sparse tensor of top, bottom, and accessories/layering combinations to recommend new outfits. 
 
-Once I had built this data set, I used it to self-teach myself a variety of recommendation systems, as well as SQL, via the python package SQL lite. 
+Once I had built this data set, I used it to self-teach myself a variety of recommendation systems, as well as SQL, via the python package SQlite. 
 
 `puretensor.py` contains my final algorithm choice. 
 It combines the coded clothing pieces into a 3D binary tensor (Top x Bottom x Accessories/Layers), applies Tucker decomposition with SVD initialization (rank=[12, 15, 20]) to reconstruct the tensor via low-rank approximation, and ranks the top 10 unseen combinations by their highest reconstructed score, excluding starting outfits.
