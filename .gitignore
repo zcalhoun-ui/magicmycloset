@@ -1,0 +1,7 @@
+*.kra
+*.venv
+creating-an-encirment.md
+package.json
+package-lock.json
+node_modules/
+.ipynb_checkpoints/
