@@ -10,7 +10,7 @@ It combines the coded clothing pieces into a 3D binary tensor (Top x Bottom x Ac
 
 `graph.py` uses Louvain community collection on the `puretensor.py` tensor to build a cluster graph. 
 
-`first.py` is my first attempt at machine learning. I used stochastic gradient descent and L2 regularization on PARAFAC factorization. This was both less effective and more wasteful than the SVD algorithm, so I tabled it for now. 
+`first.py` is my first attempt at machine learning. Using only the numpy package, I used stochastic gradient descent and L2 regularization on PARAFAC factorization. This was both less effective and more wasteful than the SVD algorithm, so I tabled it for now. 
 
 The different data assorted with this project are attached in the folder `data`:
 
