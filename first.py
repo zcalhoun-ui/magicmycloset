@@ -1,13 +1,8 @@
 import os
 import pandas as pd
 import numpy as np
-import tensorly as tl
-from tensorly.decomposition import tucker  
-import networkx as nx
-import community as community_louvain
-import matplotlib.pyplot as plt
 
-tl.set_backend('numpy')
+
 
 # 1. Get the script directory and build file paths
 def get_script_directory():
